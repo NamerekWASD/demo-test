@@ -5,3 +5,4 @@ orphans check
 socket check
 socket
 python echo: linux
+copilot keyring check
