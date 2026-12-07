@@ -3,3 +3,4 @@ Numbers use a dot as the decimal separator.
 npm binary check
 orphans check
 socket check
+socket
