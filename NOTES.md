@@ -4,3 +4,4 @@ npm binary check
 orphans check
 socket check
 socket
+python echo: linux
